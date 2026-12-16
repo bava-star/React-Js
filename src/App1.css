@@ -1,0 +1,325 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f5f5f5;
+}
+
+.navbar {
+  background: #222;
+  color: white;
+  padding: 20px 5%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.navlinks {
+  display: flex;
+  gap: 25px;
+}
+
+.navlinks a {
+  color: white;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.navlinks a:hover {
+  color: orange;
+}
+
+.products-section,
+.cart-section,
+.checkout-section,
+.success-section {
+  padding: 50px 5%;
+  scroll-margin-top: 80px;
+}
+
+.products-section {
+  text-align: center;
+}
+
+.products-section h1 {
+  margin-bottom: 10px;
+}
+
+.search {
+  width: 60%;
+  padding: 12px;
+  margin: 25px 0;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.categories {
+  margin-bottom: 30px;
+}
+
+.categories button {
+  padding: 10px 25px;
+  margin: 5px;
+  border: none;
+  background: #ddd;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.categories button.active {
+  background: #222;
+  color: white;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+  margin-top: 20px;
+}
+
+.product-card {
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px #ccc;
+  transition: 0.3s;
+}
+
+.product-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
+}
+
+.product-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+.product-card img:hover {
+  transform: scale(1.05);
+}
+
+.product-card h3 {
+  margin: 15px 0;
+}
+
+.product-card p {
+  color: green;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+button {
+  padding: 10px 20px;
+  border: none;
+  background: #222;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #e67e22;
+  transform: scale(1.05);
+}
+
+.cart-section {
+  background: white;
+  margin-top: 30px;
+}
+
+.cart-section h2 {
+  margin-bottom: 25px;
+}
+
+.cart-item {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  border-bottom: 1px solid #ddd;
+  padding: 15px 0;
+}
+
+.cart-item img {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+}
+
+.cart-item h3 {
+  margin-bottom: 10px;
+}
+
+.quantity {
+  padding: 10px;
+}
+
+.remove {
+  background: #d32f2f;
+  margin-left: 15px;
+}
+
+.checkout {
+  margin-top: 20px;
+  background: green;
+}
+
+.checkout-section {
+  background: #fff;
+  margin-top: 30px;
+}
+
+.checkout-section h2 {
+  margin-bottom: 20px;
+}
+
+.checkout-section form {
+  max-width: 500px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.checkout-section input:not([type="radio"]),
+.checkout-section textarea {
+  padding: 13px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  width: 100%;
+}
+
+.checkout-section input:focus,
+.checkout-section textarea:focus {
+  outline: none;
+  border-color: #4caf50;
+  box-shadow: 0 0 5px rgba(76, 175, 80, 0.5);
+}
+
+.checkout-section textarea {
+  height: 100px;
+}
+
+.checkout-section label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 20px 0;
+  cursor: pointer;
+}
+
+.checkout-section button {
+  background: green;
+  margin-top: 15px;
+}
+
+.success-section {
+  background: #e8f5e9;
+  text-align: center;
+  margin-top: 30px;
+}
+
+.success-section h1 {
+  color: green;
+  font-size: 60px;
+}
+
+.success-section h2 {
+  margin: 15px 0;
+}
+
+.success-section p {
+  margin: 10px;
+}
+
+.success-section button {
+  background: green;
+  margin-top: 20px;
+}
+
+footer {
+  background: #222;
+  color: white;
+  padding: 25px;
+  text-align: center;
+}
+
+footer a {
+  color: white;
+  text-decoration: none;
+}
+
+footer a:hover {
+  color: orange;
+}
+
+@media (max-width: 700px) {
+  .search {
+    width: 100%;
+  }
+
+  .navbar {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .navlinks {
+    gap: 15px;
+  }
+
+  .cart-item {
+    flex-wrap: wrap;
+  }
+}
+
+@media (max-width: 450px) {
+  .product-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* FULL WEBSITE SCREEN WIDTH */
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+#root {
+  max-width: 100% !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+/* Main page sections */
+section {
+  width: 100%;
+  max-width: 100%;
+}

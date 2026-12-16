@@ -1,0 +1,66 @@
+.navbar{
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 10px 20px;
+}
+.logo{
+    width: 80px;
+    height: 80px;
+    object-fit: contain;
+}
+/* Home1.css */
+
+body {
+  background: linear-gradient(to right, #fff0f5, #f8f4ff);
+}
+
+.bg-light {
+  background: linear-gradient(135deg, #fff5f7, #f4fdf6) !important;
+}
+
+h4 {
+  color: black;
+  font-weight: bold;
+  margin-bottom: 25px;
+  text-align: center;
+  font-family: "poppins", sans-serif;
+}
+
+.card {
+  background: #ffffff;
+  border: none;
+  border-radius: 25px;
+  box-shadow: 0 4px 15px rgba(212, 115, 160, 0.2);
+  transition: all 0.3s ease;
+  text-align: center;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 20px rgba(212, 115, 160, 0.35);
+}
+
+.card img {
+  width: 130px;
+  height: 130px;
+  border-radius: 50%; /* round shape */
+  object-fit: cover;
+  margin: auto;
+  border: 5px solid #ffd6e8;
+  transition: all 0.3s ease;
+}
+
+.card img:hover {
+  transform: scale(1.08);
+  border-color: #c8f7c5;
+}
+
+.container {
+  padding: 20px;
+}
+
+.row {
+  justify-content: center;
+  gap: 20px;
+}

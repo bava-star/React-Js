@@ -1,0 +1,30 @@
+.container{
+    width:100%;
+    margin:100;
+    text-align:start;
+    font-family:Arial;
+}
+.search-box{
+    padding:10px;
+    width: 1090px;
+    margin: 0;
+    border-radius: 5px;
+    border: 1px solid gray;
+}
+.product-list{
+     display: flex;
+
+     flex-wrap: wrap;
+     justify-content: center;
+     gap:20px;
+}
+.product-card{
+    border:  1px solid #e2dce0;
+    padding: 20px;
+    width: 200px;
+    border-radius: 10px;
+    background-color: #fafafa;
+}
+.product-card:hover{
+    background-color: rgb(238, 233, 236); 
+}

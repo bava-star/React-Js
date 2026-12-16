@@ -1,0 +1,118 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.navbar {
+  display: flex;
+  position: sticky;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 40px;
+  background: white;
+}
+
+.left-logo img {
+  width: 70px;
+}
+
+.logo h1 {
+  font-size: 32px;
+  font-weight: 600;
+  color: #444;
+}
+
+.search-box {
+  width: 280px;
+}
+
+.search-header {
+  width: 100%;
+  padding: 10px 18px;
+  border: 1px solid #ddd;
+  border-radius: 30px;
+  outline: none;
+  font-size: 15px;
+  background: #f8f8f8;
+  transition: 0.3s;
+}
+
+.search-header:focus {
+  border-color: #ff69b4;
+  background: white;
+  box-shadow: 0 0 8px rgba(255, 105, 180, 0.3);
+}
+
+.menu {
+  overflow: visible;
+  position: sticky;
+  top: 110px;
+  z-index: 999;
+  border-top: 1px solid #eee;
+  border-bottom: 1px solid #eee;
+  background: rgba(209, 175, 205, 0.973);
+}
+
+.menu ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+  padding: 8px 0;
+}
+
+.menu ul li a {
+  text-decoration: none;
+  color: #000;
+  font-size: 14px;
+  letter-spacing: 2px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.menu ul li a:hover {
+  color: #b76e79;
+}
+html {
+  scroll-behavior: smooth;
+}
+.dropdown {
+  position: relative;
+  display: inline-block;
+}
+
+.dropbtn {
+  cursor: pointer;
+  padding: 10px;
+  color: black;
+  font-weight: 500;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background: white;
+  min-width: 180px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  z-index: 9999;
+}
+
+.dropdown-content a {
+  display: block;
+  padding: 12px 15px;
+  text-decoration: none;
+  color: black;
+}
+
+.dropdown-content a:hover {
+  background: #f5f5f5;
+  color: #ff69b4;
+}
+
+.dropdown:hover .dropdown-content {
+  display: block;
+}
