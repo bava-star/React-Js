@@ -2,6 +2,9 @@ import React from "react";
 import "./Carousel.css";
 import "bootstrap/dist/css/bootstrap.min.css";
 import "bootstrap/dist/js/bootstrap.bundle.js";
+import banner1 from "./assets/banner.webp";
+import banner2 from "./assets/banner2.avif";
+import banner3 from "./assets/banner3.webp";
 
 function Response() {
   return (
@@ -37,7 +40,7 @@ function Response() {
         {/* Slide 1 */}
         <div className="carousel-item active">
           <img
-            src="src/assets/banner1.webp"
+            src={banner1}
             className="d-block w-100"
             alt="Slide 1"
           />
@@ -53,7 +56,7 @@ function Response() {
         {/* Slide 2 */}
         <div className="carousel-item">
           <img
-            src="src/assets/banner2.avif"
+            src={banner2}
             className="d-block w-100"
             alt="Slide 2"
           />
@@ -69,7 +72,7 @@ function Response() {
         {/* Slide 3 */}
         <div className="carousel-item">
           <img
-            src="src/assets/banner3.webp"
+            src={banner3}
             className="d-block w-100"
             alt="Slide 3"
           />
