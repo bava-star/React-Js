@@ -1,3 +1,4 @@
+/* GENERAL RESET */
 
 * {
   margin: 0;
@@ -5,24 +6,47 @@
   box-sizing: border-box;
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+}
+
+/* HEADER */
+
 .navbar {
   display: flex;
   position: sticky;
+  top: 0;
+  z-index: 1001;
   align-items: center;
   justify-content: space-between;
   padding: 15px 40px;
+  height: 100px;
+  margin: 0;
   background: white;
 }
 
+/* LOGO IMAGE */
+
 .left-logo img {
   width: 70px;
+  display: block;
 }
+
+/* WEBSITE NAME */
 
 .logo h1 {
   font-size: 32px;
   font-weight: 600;
   color: #444;
+  margin: 0;
 }
+
+/* SEARCH BOX */
 
 .search-box {
   width: 280px;
@@ -45,23 +69,33 @@
   box-shadow: 0 0 8px rgba(255, 105, 180, 0.3);
 }
 
+/* NAVIGATION BAR */
+
 .menu {
-  overflow: visible;
   position: sticky;
-  top: 110px;
-  z-index: 999;
+  top: 100px;
+  z-index: 1000;
+  overflow: visible;
+  margin: 0;
+  padding: 0;
   border-top: 1px solid #eee;
   border-bottom: 1px solid #eee;
   background: rgba(209, 175, 205, 0.973);
 }
 
+/* NAVIGATION LIST */
+
 .menu ul {
   list-style: none;
   display: flex;
   justify-content: center;
+  align-items: center;
   gap: 50px;
-  padding: 8px 0;
+  margin: 0;
+  padding: 18px 0;
 }
+
+/* NAVIGATION LINKS */
 
 .menu ul li a {
   text-decoration: none;
@@ -75,44 +109,72 @@
 .menu ul li a:hover {
   color: #b76e79;
 }
-html {
-  scroll-behavior: smooth;
-}
+
+/* SHOP DROPDOWN */
+
 .dropdown {
   position: relative;
-  display: inline-block;
 }
 
-.dropbtn {
-  cursor: pointer;
-  padding: 10px;
+/* SHOP BUTTON */
+
+.menu .dropdown .dropbtn {
+  background: transparent;
+  background-color: transparent;
+  border: none;
+  box-shadow: none;
   color: black;
+  font-family: inherit;
+  font-size: 14px;
   font-weight: 500;
+  letter-spacing: 2px;
+  cursor: pointer;
+  padding: 0;
 }
+
+.menu .dropdown .dropbtn:hover {
+  background: transparent;
+  color: #b76e79;
+}
+
+.menu .dropdown .dropbtn:focus {
+  background: transparent;
+}
+
+/* DROPDOWN CONTENT */
 
 .dropdown-content {
-  display: none;
+  display: block;
   position: absolute;
   top: 100%;
   left: 0;
-  background: white;
+  background-color: white;
   min-width: 180px;
-  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
-  z-index: 9999;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  z-index: 1002;
 }
+
+/* DROPDOWN LINKS */
 
 .dropdown-content a {
   display: block;
-  padding: 12px 15px;
+  padding: 12px 16px;
   text-decoration: none;
   color: black;
+  white-space: nowrap;
+  font-size: 14px;
+  letter-spacing: 1px;
 }
 
 .dropdown-content a:hover {
-  background: #f5f5f5;
-  color: #ff69b4;
+  background-color: #f8e8ee;
+  color: #b76e79;
 }
 
-.dropdown:hover .dropdown-content {
-  display: block;
+/* PREVENT CONTENT HIDING BEHIND STICKY NAV */
+
+#home,
+#contact,
+#about {
+  scroll-margin-top: 165px;
 }
